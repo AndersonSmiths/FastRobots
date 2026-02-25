@@ -5,17 +5,17 @@ $text-color: #333;
 
 // Set theme colors based on the color_scheme variable
 @if $color_scheme == 'dark' {
-  $primary-color: #333;
-  $background-color: #000;
-  $text-color: #fff;
+  $primary-color: #333 !global;
+  $background-color: #000 !global;
+  $text-color: #fff !global;
 } @else if $color_scheme == 'aqua' {
-  $primary-color: #598392;
-  $background-color: #eff6e0;
-  $text-color: #01161e;
+  $primary-color: #598392 !global;
+  $background-color: #eff6e0 !global;
+  $text-color: #01161e !global;
 } @else if $color_scheme == 'desert' {
-  $primary-color: #925959;
-  $background-color: #f6f1e0;
-  $text-color: #1e0101;
+  $primary-color: #925959 !global;
+  $background-color: #f6f1e0 !global;
+  $text-color: #1e0101 !global;
 }
 
 
